@@ -1,0 +1,41 @@
+id,name,lat,lng,priority,time_window_start,time_window_end
+S012,"House 34, Cantt",29.401194,71.644649,standard,,
+S013,"House 330, Chauburji",29.412537,71.761301,standard,,
+S027,"House 37, Township",29.447105,71.71187,urgent,15:00,17:00
+S024,"House 366, Airport Road",29.422138,71.735198,standard,12:00,14:00
+S035,"House 147, Green Town",29.343915,71.740032,standard,,
+S029,"House 182, Iqbal Town",29.409537,71.611225,urgent,,
+S040,"House 290, University Chowk",29.396918,71.747182,urgent,,
+S008,"House 120, Township",29.391268,71.666657,standard,,
+S023,"House 282, Jail Road",29.388236,71.609569,standard,17:00,19:00
+S005,"House 184, Anarkali",29.38979,71.721289,urgent,,
+S037,"House 30, Circular Road",29.375139,71.761313,standard,15:00,17:00
+S031,"House 72, Wapda Town",29.452532,71.709764,standard,17:00,19:00
+S002,"House 120, Circular Road",29.39249,71.622791,standard,12:00,14:00
+S006,"House 194, Cantt",29.427706,71.631163,standard,,
+S030,"House 51, Gulberg",29.352042,71.709639,standard,,
+S032,"House 26, Faisal Town",29.362149,71.70412,standard,10:00,12:00
+S007,"House 99, University Chowk",29.429839,71.70482,standard,,
+S018,"House 394, Model Town",29.461177,71.66977,standard,14:00,16:00
+S033,"House 122, Model Town",29.365121,71.63406,standard,,
+S004,"House 175, Model Town",29.405787,71.745829,standard,16:00,18:00
+S019,"House 257, Lake City",29.380412,71.662267,standard,14:00,16:00
+S020,"House 79, Wapda Town",29.399445,71.624994,standard,12:00,14:00
+S028,"House 125, Canal Road",29.357826,71.679733,standard,17:00,19:00
+S001,"House 347, Shahdara",29.388324,71.673579,standard,10:00,12:00
+S003,"House 215, Iqbal Town",29.3839,71.683148,standard,,
+S025,"House 62, Cavalry Ground",29.368492,71.759775,standard,,
+S011,"House 394, Main Boulevard",29.359306,71.693667,standard,,
+S015,"House 71, PCSIR Society",29.336898,71.64399,standard,,
+S010,"House 84, DHA Phase 2",29.359463,71.736885,standard,12:00,14:00
+S036,"House 98, Main Boulevard",29.333354,71.721137,standard,,
+S022,"House 44, Samanabad",29.464352,71.693305,standard,10:00,12:00
+S009,"House 190, Multan Road",29.42521,71.645768,standard,,
+S026,"House 4, Satellite Town",29.395839,71.70447,standard,12:00,14:00
+S038,"House 42, Mall Road",29.44278,71.701249,standard,,
+S016,"House 349, Gulberg",29.373971,71.682112,standard,11:00,13:00
+S039,"House 292, DHA Phase 2",29.406785,71.66624,standard,10:00,12:00
+S014,"House 383, Faisal Town",29.359843,71.694454,standard,,
+S017,"House 129, Askari",29.37961,71.693368,standard,,
+S021,"House 251, Mall Road",29.375315,71.707202,standard,,
+S034,"House 85, Sabzazar",29.420737,71.733316,standard,,

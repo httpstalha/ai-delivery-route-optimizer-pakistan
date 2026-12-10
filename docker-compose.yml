@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      FUEL_PRICE_PKR: "280"
+      AVG_SPEED_KMH: "25"
+      VEHICLE_KM_PER_LITRE: "35"
+      SERVICE_MINUTES_PER_STOP: "4"
+      RANDOM_SEED: "42"
+
+  ui:
+    build: .
+    command: streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
