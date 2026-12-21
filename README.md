@@ -329,5 +329,4 @@ Every setting has a working default; override via environment variables
 Building AI & automation projects with Python:
 [github.com/httpstalha](https://github.com/httpstalha)
 
-Part of a daily series of end-to-end AI/ML projects solving real market
-problems. Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT License](LICENSE).
